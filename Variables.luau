@@ -42,6 +42,7 @@ math_cos = clonefunction(math["cos"]);
 math_rad = clonefunction(math["rad"]);
 math_sqrt = clonefunction(math["sqrt"]);
 math_ceil = clonefunction(math["ceil"]);
+math_round = clonefunction(math["round"]);
 
 math_pi = math["pi"];
 
