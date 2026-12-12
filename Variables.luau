@@ -86,13 +86,13 @@ udim_new = clonefunction(UDim["new"]);
 udim2_new = clonefunction(UDim2["new"]);
 udim2_from_offset = clonefunction(UDim2["fromOffset"]);
 
-game_id = game["GameId"];
 instance_new = clonefunction(Instance["new"]);
 
 debug_info = clonefunction(debug["info"]);
 
 string_lower = clonefunction(string["lower"]);
 string_find = clonefunction(string["find"]);
+string_gsub = clonefunction(string["gsub"]);
 
 coroutine_close = clonefunction(coroutine["close"]);
 coroutine_yield = clonefunction(coroutine["yield"]);
